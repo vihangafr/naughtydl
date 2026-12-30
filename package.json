@@ -1,0 +1,54 @@
+{
+  "name": "naughtydl",
+  "version": "1.0.0",
+  "description": "Unofficial 18+ video search, details and downloader for 9 adult sites. Library and CLI, built on yt-dlp. No API key, no npm dependencies.",
+  "type": "module",
+  "bin": {
+    "naughtydl": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "license": "MIT",
+  "keywords": [
+    "scraper",
+    "video-downloader",
+    "downloader",
+    "search",
+    "yt-dlp",
+    "cli",
+    "adult",
+    "nsfw",
+    "18+",
+    "vihangayt"
+  ],
+  "files": [
+    "src"
+  ],
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "author": {
+    "name": "Vihanga",
+    "url": "https://vihangayt.com"
+  },
+  "homepage": "https://github.com/vihangafr/naughtydl#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/naughtydl.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vihangafr/naughtydl/issues"
+  }
+}
